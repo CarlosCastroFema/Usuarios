@@ -12,7 +12,11 @@ object frClonarDerechos: TfrClonarDerechos
   Font.Style = []
   OldCreateOrder = False
   OnClose = FormClose
+  OnCreate = FormCreate
   OnShow = FormShow
+  DesignSize = (
+    608
+    458)
   PixelsPerInch = 96
   TextHeight = 13
   object Label1: TLabel
@@ -27,6 +31,7 @@ object frClonarDerechos: TfrClonarDerechos
     Top = 64
     Width = 561
     Height = 377
+    Anchors = [akLeft, akTop, akRight, akBottom]
     TabOrder = 0
     object cxGrid1DBTableView1: TcxGridDBTableView
       Navigator.Buttons.CustomButtons = <>

@@ -54,6 +54,7 @@ type
       APrevFocusedRecord, AFocusedRecord: TcxCustomGridRecord;
       ANewItemRecordFocusingChanged: Boolean);
     procedure btnClonarClick(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
   private
     { Private declarations }
   public
@@ -114,6 +115,11 @@ procedure TfrClonarDerechos.FormClose(Sender: TObject;
   var Action: TCloseAction);
 begin
   qrUsuarios.Active := false;
+end;
+
+procedure TfrClonarDerechos.FormCreate(Sender: TObject);
+begin
+cxGrid1DBTableView1.ApplyBestFit();
 end;
 
 procedure TfrClonarDerechos.FormShow(Sender: TObject);
