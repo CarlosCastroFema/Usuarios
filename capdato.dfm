@@ -1,0 +1,130 @@
+object frcapdato: Tfrcapdato
+  Left = 0
+  Top = 0
+  BorderIcons = []
+  BorderStyle = bsDialog
+  Caption = 'Captura Dato'
+  ClientHeight = 182
+  ClientWidth = 337
+  Color = clBtnFace
+  Font.Charset = ANSI_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Verdana'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object lbnombre: TLabel
+    Left = 56
+    Top = 72
+    Width = 54
+    Height = 13
+    Caption = 'lbnombre'
+  end
+  object lbobserva: TLabel
+    Left = 8
+    Top = 8
+    Width = 84
+    Height = 13
+    Caption = 'Observaciones'
+  end
+  object lbnombre1: TLabel
+    Left = 56
+    Top = 28
+    Width = 54
+    Height = 13
+    Caption = 'lbnombre'
+  end
+  object eddato1: TEdfm
+    Left = 56
+    Top = 45
+    Width = 89
+    Height = 21
+    TabOrder = 0
+    TextHint = True
+    ColorOnFocus = clWindow
+    ColorOnNotFocus = clWindow
+    FontColorOnFocus = clWindowText
+    FontColorOnNotFocus = clWindowText
+    FontColorOnOverWrite = clWindowText
+    EditType = etString
+    EditKeyByTab = #9
+    EditAlign = etAlignNone
+    EditLengthAlign = 0
+    EditPrecision = 0
+    ValueInteger = 0
+    ValueDate = 40808.000000000000000000
+    ValueTime = 0.729009490740740700
+    TimeSeconds = False
+    FirstCharUpper = False
+    FirstCharUpList = ' ('
+    WidthOnFocus = 0
+    ManualRange = False
+    ManualMax = 1000.000000000000000000
+    Nonulo = False
+    PrimeroPC = False
+    IndicePC = 0
+  end
+  object eddato: TEdfm
+    Left = 56
+    Top = 89
+    Width = 177
+    Height = 21
+    TabOrder = 1
+    TextHint = True
+    ColorOnFocus = clWindow
+    ColorOnNotFocus = clWindow
+    FontColorOnFocus = clWindowText
+    FontColorOnNotFocus = clWindowText
+    FontColorOnOverWrite = clWindowText
+    EditType = etString
+    EditKeyByTab = #9
+    EditAlign = etAlignNone
+    EditLengthAlign = 0
+    EditPrecision = 0
+    ValueInteger = 0
+    ValueDate = 40808.000000000000000000
+    ValueTime = 0.729009490740740700
+    TimeSeconds = False
+    FirstCharUpper = False
+    FirstCharUpList = ' ('
+    WidthOnFocus = 0
+    ManualRange = False
+    ManualMax = 1000.000000000000000000
+    Nonulo = False
+    PrimeroPC = False
+    IndicePC = 0
+  end
+  object BitBtn1: TBitBtn
+    Left = 48
+    Top = 132
+    Width = 75
+    Height = 25
+    Caption = 'Cancelar'
+    TabOrder = 3
+    OnClick = BitBtn1Click
+  end
+  object BitBtn2: TBitBtn
+    Left = 184
+    Top = 132
+    Width = 75
+    Height = 25
+    Caption = 'Aceptar'
+    TabOrder = 4
+    OnClick = BitBtn2Click
+  end
+  object edobserva: Tmefm
+    Left = 8
+    Top = 27
+    Width = 313
+    Height = 83
+    TabOrder = 2
+    Nonulo = False
+    PrimeroPC = False
+    IndicePC = 0
+  end
+end
